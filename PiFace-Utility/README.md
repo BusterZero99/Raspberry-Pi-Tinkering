@@ -1,1 +1,1 @@
-This requires the Python library python3-pifacecad
+This requires the Python library python3-pifacecad https://github.com/piface/pifacecad
